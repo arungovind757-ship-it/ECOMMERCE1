@@ -1,0 +1,1 @@
+curl -I https://samrudhi-pvc-blinds.onrender.com/api/materials
